@@ -1,0 +1,447 @@
+#EXTM3U
+#EXTINF:-1 tvg-ID="beinsportsnews.qa" tvg-name="beIN Sports News HD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports News HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/28939.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN Sports Global HD" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports Global HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/28938.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN Sports Global HD (B)" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports Global HD (B)
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1813397.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnews.qa" tvg-name="beIN SPORTS NEWS SD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS NEWS SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/274145.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN Sports Global UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports Global UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/43.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnews.qa" tvg-name="beIN SPORTS NEWS UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN SPORTS NEWS UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22198.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnews.qa" tvg-name="beIN Sports News UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports News UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/44.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN SPORTS GLOBAL 4K" tvg-logo="http://138.199.27.237:8080/0tv_logo/3529.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN SPORTS GLOBAL 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22199.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN SPORTS GLOBAL SD" tvg-logo="http://138.199.27.237:8080/0tv_logo/3529.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS GLOBAL SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/274143.m3u8
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="beIN Sports Global SD (B)" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports Global SD (B)
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1813398.m3u8
+#EXTINF:-1 tvg-ID="beinsports4k.qa" tvg-name="beIN. ULTRA UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BIN4K.png" group-title="|AR| ✪ BEIN SPORT HD",beIN. ULTRA UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/312095.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN REPLAY FINAL UCL" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT HD",beIN REPLAY FINAL UCL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/235750.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN REPLAY FINAL FA CUP" tvg-logo="http://138.199.27.237:8080/0tv_logo/400.png" group-title="|AR| ✪ BEIN SPORT HD",beIN REPLAY FINAL FA CUP
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/235755.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1.m3u8
+#EXTINF:-1 tvg-ID="beinsportsmax1.qa" tvg-name="beIN Sports 1 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534831.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108161.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121789.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="BEIN SPORTS 1 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 1 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272468.m3u8
+#EXTINF:-1 tvg-ID="beinsportsmax1.qa" tvg-name="beIN Sports 1 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114053.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3854.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269943.m3u8
+#EXTINF:-1 tvg-ID="beinsportsmax1.qa" tvg-name="beIN Sports⚽️ 1 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports⚽️ 1 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2541.m3u8
+#EXTINF:-1 tvg-ID="beinsportsmax1.qa" tvg-name="beIN SPORTS 1 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 1 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245836.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 1 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 1 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269952.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534830.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108162.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121790.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="BEIN SPORTS 2 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 2 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272467.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114052.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3853.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269944.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 2 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2540.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN SPORTS 2 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 2 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245835.m3u8
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="beIN Sports 2 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 2 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269953.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 3 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/4.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 3 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534829.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 HD BEEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 3 HD BEEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108164.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 3 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121791.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="BEIN SPORTS 3 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 3 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272465.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114050.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3851.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269945.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 3 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2538.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN SPORTS 3 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein/BEIN1.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 3 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245833.m3u8
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="beIN Sports 3 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 3 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269954.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 4 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/5.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 4 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534828.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 4 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108165.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 4 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121792.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="BEIN SPORTS 4 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 4 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272464.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 4 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114049.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 4 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3850.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 4 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269946.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN Sports 4 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 4 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/10795.m3u8
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="beIN SPORTS 4 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 4 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245832.m3u8
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="beIN Sports 4 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 4 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269962.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 5 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/6.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 5 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534827.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 5 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108166.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 5 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121793.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="BEIN SPORTS 5 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 5 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272463.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 5 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114048.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 5 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3849.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 5 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269947.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 5 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2536.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN SPORTS 5 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 5 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245831.m3u8
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="beIN Sports 5 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 5 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269956.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 6 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/7.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 6 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/534826.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 6 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108167.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 6 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121794.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="BEIN SPORTS 6 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 6 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272462.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 6 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114047.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 6 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3848.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 6 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269948.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 6 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2535.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN SPORTS 6 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 6 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245830.m3u8
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="beIN Sports 6 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 6 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269957.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 7 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/8.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 7 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/578834.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 7 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108168.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 APPEL" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 7 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121795.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="BEIN SPORTS 7 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 7 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272461.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 7 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114046.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 7 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3847.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 7 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269949.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 7 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2534.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN SPORTS 7 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 7 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245829.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 7 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 7 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269958.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 8 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/9.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 ᴴᴰ" tvg-logo="" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 8 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/578835.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 8 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108169.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 APPEL" tvg-logo="" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 8 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121796.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="BEIN SPORTS 8 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 8 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272460.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 8 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114045.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 8 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/10361.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 Nexus 4K" tvg-logo="" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 8 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269950.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN Sports 8 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 8 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2533.m3u8
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="beIN SPORTS 8 SD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 8 SD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245828.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 8 Nexus SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 8 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269961.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 9 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 9 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/10.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 ᴴᴰ" tvg-logo="" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 9 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/578836.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 HD BEE TV" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 9 HD BEE TV
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108170.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 APPEL" tvg-logo="" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 9 APPEL
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1121797.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="BEIN SPORTS 9 TOD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT HD",BEIN SPORTS 9 TOD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/272459.m3u8
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="beIN Sports 9 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 9 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114044.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 9 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/10362.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 Nexus 4K" tvg-logo="" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 9 Nexus 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269951.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 9 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2532.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN Sports 9 Nexus SD" tvg-logo="" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 9 Nexus SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269960.m3u8
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="beIN SP⚽RTS 9 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SP⚽RTS 9 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245827.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra1.qa" tvg-name="beIN Sports XTRA 1 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 1 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117124.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra1.qa" tvg-name="beIN Sports XTRA 1 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 1 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117125.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra1.qa" tvg-name="beIN Sports XTRA 1 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 1 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117123.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra1.qa" tvg-name="beIN Sports XTRA 1 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 1 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117126.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra2.qa" tvg-name="beIN Sports XTRA 2 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 2 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117129.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra2.qa" tvg-name="beIN Sports XTRA 2 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 2 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117130.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra2.qa" tvg-name="beIN Sports XTRA 2 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 2 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117128.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra2.qa" tvg-name="beIN Sports XTRA 2 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 2 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/117131.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN Sports XTRA 3 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 3 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN Sports XSTRA 3 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XSTRA 3 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/108163.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN Sports 3 XTRA UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 XTRA UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/114051.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN Sports XTRA 3 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 3 UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3852.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN Sports XSTRA 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XSTRA 3 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2539.m3u8
+#EXTINF:-1 tvg-ID="beinsportsxtra3.qa" tvg-name="beIN SPORTS XSTRA 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS XSTRA 3 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245834.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 4 HD" tvg-logo="https://i.postimg.cc/4xyXKPZ1/IMG-3534.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 4 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572902.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 5 HD" tvg-logo="https://i.postimg.cc/QNg8vV0c/IMG-3533.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 5 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572906.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 6 HD" tvg-logo="https://i.postimg.cc/mk4btG2c/IMG-3532.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 6 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572910.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 7 HD" tvg-logo="https://i.postimg.cc/9fS0XS7T/IMG-3531.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 7 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572914.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 8 HD" tvg-logo="https://i.postimg.cc/c4Mv7Xpy/IMG-3530.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 8 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572918.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 9 HD" tvg-logo="https://i.postimg.cc/4dBc1w7x/IMG-3529.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 9 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572922.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 4 SD" tvg-logo="https://i.postimg.cc/4xyXKPZ1/IMG-3534.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 4 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572903.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 5 SD" tvg-logo="https://i.postimg.cc/QNg8vV0c/IMG-3533.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 5 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572907.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 6 SD" tvg-logo="https://i.postimg.cc/mk4btG2c/IMG-3532.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 6 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572911.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 7 SD" tvg-logo="https://i.postimg.cc/9fS0XS7T/IMG-3531.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 7 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572915.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 8 SD" tvg-logo="https://i.postimg.cc/c4Mv7Xpy/IMG-3530.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 8 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572919.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 9 SD" tvg-logo="https://i.postimg.cc/4dBc1w7x/IMG-3529.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 9 SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572923.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 4 4K" tvg-logo="https://i.postimg.cc/4xyXKPZ1/IMG-3534.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 4 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572904.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 5 4K" tvg-logo="https://i.postimg.cc/QNg8vV0c/IMG-3533.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 5 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572908.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 6 4K" tvg-logo="https://i.postimg.cc/mk4btG2c/IMG-3532.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 6 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572912.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 7 4K" tvg-logo="https://i.postimg.cc/9fS0XS7T/IMG-3531.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 7 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572916.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 8 4K" tvg-logo="https://i.postimg.cc/c4Mv7Xpy/IMG-3530.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 8 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572920.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports XTRA 9 4K" tvg-logo="https://i.postimg.cc/4dBc1w7x/IMG-3529.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 9 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1572924.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="beIN Sports 1 EN ᵁᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQET-BEIN-SPORT/bs.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 EN ᵁᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/11.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN Sports 1 EN HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-1HDENG.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 EN HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/2531.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN Sport English HD 1" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT HD",beIN Sport English HD 1
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269964.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN Sports 1 EN HEVC" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-1UHDENG.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 EN HEVC
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22195.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN SPORTS 1 EN SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-1ENG.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 1 EN SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/49727.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN SPORTS 1 EN SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-1ENG.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 1 EN SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245826.m3u8
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="beIN Sport English SD 1" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT SD",beIN Sport English SD 1
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269965.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN Sports 2 EN HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-2HDENG.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 EN HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/10369.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN Sport English HD 2" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT HD",beIN Sport English HD 2
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269967.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN Sports 2 EN HEVC" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-2UHDENG.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 EN HEVC
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22196.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN SPORTS 2 EN SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-2ENG.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 2 EN SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/49728.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN SPORTS 2 EN SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEIN-2ENG.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS 2 EN SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/245825.m3u8
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="beIN Sport English SD 2" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT SD",beIN Sport English SD 2
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1269968.m3u8
+#EXTINF:-1 tvg-ID="beinsports1fr.qa" tvg-name="beIN Sports 1 UHD FR" tvg-logo="http://138.199.27.237:8080/0tv_logo/119.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 UHD FR
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/14.m3u8
+#EXTINF:-1 tvg-ID="beinsports1fr.qa" tvg-name="beIN Sports 1 HD FR" tvg-logo="http://138.199.27.237:8080/0tv_logo/119.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 HD FR
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/11016.m3u8
+#EXTINF:-1 tvg-ID="beinsports1fr.qa" tvg-name="beIN Sports 1 FR UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/119.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 FR UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/149600.m3u8
+#EXTINF:-1 tvg-ID="beinsports2fr.qa" tvg-name="beIN Sports 2 UHD FR" tvg-logo="http://138.199.27.237:8080/0tv_logo/120.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 UHD FR
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/15.m3u8
+#EXTINF:-1 tvg-ID="beinsports2fr.qa" tvg-name="beIN Sports 2 HD FR" tvg-logo="http://138.199.27.237:8080/0tv_logo/120.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 HD FR
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/11017.m3u8
+#EXTINF:-1 tvg-ID="beinsports2fr.qa" tvg-name="beIN Sports 2 FR UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/120.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 FR UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/149601.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnba.qa" tvg-name="beIN Sports Nba HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein/BEINNBA-HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports Nba HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/3845.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnba.qa" tvg-name="beIN Sports NBA SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein/BEINNBA.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports NBA SD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/57044.m3u8
+#EXTINF:-1 tvg-ID="beinsportsnba.qa" tvg-name="beIN Sports NBA UHD" tvg-logo="http://138.199.27.237:8080/BEIN/BEINSPORTNBA.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports NBA UHD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/149602.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 1 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports1.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 1 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492949.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 1 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports1.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 1 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492950.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 1 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports1.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 1 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492951.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 1 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports1.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 1 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492952.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 2 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports2.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 2 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492953.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 2 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports2.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 2 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492954.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 2 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports2.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 2 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492955.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 2 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports2.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 2 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492956.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 3 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports3.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 3 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492957.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 3 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports3.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 3 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492958.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 3 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports3.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 3 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492959.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 3 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports3.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 3 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492960.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 4 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports4.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 4 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492961.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 4 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports4.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 4 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492962.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 4 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports4.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 4 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492963.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 4 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports4.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 4 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492964.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 5 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports5.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 5 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492965.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 5 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports5.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 5 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492966.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 5 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports5.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 5 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492967.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 5 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports5.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 5 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492968.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 6 |-2H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports6.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 6 |-2H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492969.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 6 |-4H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports6.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 6 |-4H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492970.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 6 |-8H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports6.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 6 |-8H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492971.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Bein Sports 6 |-12H|" tvg-logo="http://138.199.27.237:8080/BEIN/BeinSports/bein-sports6.png" group-title="|AR| ✪ BEIN SPORT DELAY",Bein Sports 6 |-12H|
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/492972.m3u8
+#EXTINF:-1 tvg-ID="alkassone.qa" tvg-name="|AR| AL KASS 1 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS1.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 1 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22837.m3u8
+#EXTINF:-1 tvg-ID="alkasstwo.qa" tvg-name="|AR| AL KASS 2 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS2.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 2 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22838.m3u8
+#EXTINF:-1 tvg-ID="alkassthree.qa" tvg-name="|AR| AL KASS 3 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS3.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 3 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22839.m3u8
+#EXTINF:-1 tvg-ID="alkassfour.qa" tvg-name="|AR| AL KASS 4 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS4.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 4 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22840.m3u8
+#EXTINF:-1 tvg-ID="alkassfive.qa" tvg-name="|AR| AL KASS 5 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS5.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 5 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22841.m3u8
+#EXTINF:-1 tvg-ID="alkasssix.qa" tvg-name="|AR| AL KASS 6 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS6.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 6 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/22842.m3u8
+#EXTINF:-1 tvg-ID="alkassseven.qa" tvg-name="|AR| AL KASS 7 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS7.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 7 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/28271.m3u8
+#EXTINF:-1 tvg-ID="alkasseight.qa" tvg-name="|AR| AL KASS 8 ᴴᴰ" tvg-logo="http://138.199.27.237:8080/BEIN/ALKASS/ALKASS8.png" group-title="|AR| ✪ AL KASS HD",|AR| AL KASS 8 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/38857.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH SPORT  1  UHD 4K" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH SPORT  1  UHD 4K
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1630479.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| Thmanyah Super Cup Spain ᵁᴴᴰ" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| Thmanyah Super Cup Spain ᵁᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1845359.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH SPORT  1 HD" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH SPORT  1 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1549876.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH 1 HD" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH 1 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1848330.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Thmanayh 1 ᴴᴰ" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",Thmanayh 1 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1629450.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH SPORT  1 HEVC" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH SPORT  1 HEVC
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1549874.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH SPORT  2 HD" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH SPORT  2 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1549877.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH 2 HD" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH 2 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1848331.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Thmanayh 2 ᴴᴰ" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",Thmanayh 2 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1629451.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH SPORT 2 HEVC" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH SPORT 2 HEVC
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1549875.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH 3 HD" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH 3 HD
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1848332.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="Thmanayh 3 ᴴᴰ" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",Thmanayh 3 ᴴᴰ
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1629452.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH MANASA 1" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH MANASA 1
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1597497.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH MANASA 2" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH MANASA 2
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1597570.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| THMANYAH MANASA 3" tvg-logo="https://destinationksa.com/wp-content/uploads/2025/06/Layan-Life-1.png" group-title="|AR| ✪ THMANYAH SPORT",|AR| THMANYAH MANASA 3
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1597571.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 1" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 1
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585037.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 2
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585038.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 3" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 3
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585039.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 4" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 4
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585040.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 5" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 5
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585041.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 6" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 6
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585042.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 7" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 7
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585043.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 8" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 8
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585044.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 9" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 9
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585045.m3u8
+#EXTINF:-1 tvg-ID="" tvg-name="|AR| SHAHID PPV 10" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_t6LvVtay92CxUoNq-zeJ2PEsfHmxWRSJXu57Xw1Zby9-WvH28vYo94GEmNUPH2GelJK4bVIzsHsxbXEEwJnr138Ts1mWqm8_CiGKgZz81pt3IB-IYpbRYPzrNwKB8MJtiEak-LyCLDIP/w640-h360/unnamed.jpg" group-title="|AR| ✪  SHAHID SPORT PPV",|AR| SHAHID PPV 10
+http://114816248306.elg-26.com:80/live/dv6ika8ii7564578687789ZER/flaj1pjm0z/1585046.m3u8
